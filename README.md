@@ -39,7 +39,7 @@ You can view a fully working demo at [demo-nextjs-with-supabase.vercel.app](http
 
 ## Deploy to Cloudflare Workers
 
-In the supp12 Worker, add `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` under **Settings → Build → Build variables and secrets**. Next.js embeds these public values during the build, so rebuild after changing either one.
+In the sup12 Worker, add `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` under **Settings → Build → Build variables and secrets**. Next.js embeds these public values during the build, so rebuild after changing either one.
 
 Keep `SUPABASE_SERVICE_ROLE_KEY` and `DB_URL` in the Worker's runtime secrets under **Settings → Variables & Secrets**. Use the publishable or legacy anon key for the browser.
 
@@ -116,7 +116,7 @@ Please file feedback and issues over on the [Supabase GitHub org](https://github
 
 ## Deploy SUPP12 to Cloudflare Workers
 
-Connect the SUPP12 repository to the Worker named `supp12`. Set the root directory to `/`, the build command to `npm run cloudflare:build`, and the deploy command to `npm run cloudflare:deploy`.
+Connect the SUPP12 repository to the Worker named `sup12`. Set the root directory to `/`, the build command to `npm run cloudflare:build`, and the deploy command to `npm run cloudflare:deploy`.
 
 - Under **Builds**, set `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `NEXT_PUBLIC_SITE_URL`, and `NEXT_PUBLIC_SANDBOX_MODE` from the SUPP12 environment. Rebuild after changing public build variables.
 - Under **Runtime variables and secrets → Production**, set `DB_URL` and `SUPABASE_SERVICE_ROLE_KEY` as secrets. Add SolidPay settings from `.env.example` at runtime if automatic payments are used. Store the API key and relay secret as secrets.

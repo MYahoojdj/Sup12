@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "supp12",
+  "name": "sup12",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-11-19",
   "compatibility_flags": [
@@ -18,7 +18,7 @@
   "services": [
     {
       "binding": "WORKER_SELF_REFERENCE",
-      "service": "supp12"
+      "service": "sup12"
     }
   ],
   "images": {

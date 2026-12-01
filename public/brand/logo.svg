@@ -1,0 +1,19 @@
+<svg width="720" height="180" viewBox="0 0 720 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">SUPP12</title>
+  <defs>
+    <filter id="magenta-glow" x="-30%" y="-50%" width="160%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feFlood flood-color="#ff2e88" flood-opacity="0.9"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="amber-glow" x="-40%" y="-50%" width="180%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feFlood flood-color="#ffc83d" flood-opacity="0.8"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <text x="26" y="132" fill="#f6eefc" font-family="Impact, Arial Black, sans-serif" font-size="128" font-weight="900" letter-spacing="-2" filter="url(#magenta-glow)">SUPP</text>
+  <text x="438" y="132" fill="#ffc83d" font-family="Impact, Arial Black, sans-serif" font-size="128" font-weight="900" letter-spacing="-2" filter="url(#amber-glow)">12</text>
+</svg>

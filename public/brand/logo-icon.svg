@@ -1,0 +1,17 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">SUPP12 icon</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#1d1040"/>
+      <stop offset="1" stop-color="#0a0618"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feFlood flood-color="#ff2e88" flood-opacity="0.9"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="36" y="36" width="440" height="440" rx="112" fill="url(#bg)" stroke="#ff2e88" stroke-width="14" filter="url(#glow)"/>
+  <text x="256" y="300" text-anchor="middle" fill="#f6eefc" font-family="Impact, Arial Black, sans-serif" font-size="178" font-weight="900" letter-spacing="-8">S<tspan fill="#ffc83d">12</tspan></text>
+</svg>

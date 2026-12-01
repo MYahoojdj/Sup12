@@ -1,0 +1,1 @@
+export const REFERRAL_REWARD_AMOUNT = 600;
